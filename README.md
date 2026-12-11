@@ -55,7 +55,7 @@ paydo bo'ladigna fayl joylashuvi
 ./build/build/bundle/bin/main.exe
 ```
 
-**Muhim eslatma asosiy loyha papkasidagi assets papkasini build/build/bundle/bin papkasiga tashlash kere agarda build qilsangizs **
+##Muhim eslatma asosiy loyha papkasidagi assets papkasini build/build/bundle/bin papkasiga tashlash kere agarda build qilsangizs 
 
 Bundle Jolt va wgpu DLL’larini o‘z ichiga oladi; executable’ni ishga
 tushirishda build hook qayta ishlamaydi. `dart run` hook’larni chaqiradi,
