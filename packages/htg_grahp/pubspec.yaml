@@ -1,0 +1,20 @@
+name: htg_grahp
+description: A pure Dart, GPU-first 3D graphics library.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  ffi: ^2.2.0
+  gltfx: ^0.1.0
+  gpux: ^0.1.0
+  image: ^4.13.1
+  vector_math: ^2.4.4
+  wgpu: ^0.1.0
+  win32: ^6.4.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
